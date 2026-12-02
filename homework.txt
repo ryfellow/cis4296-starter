@@ -1,0 +1,5 @@
+Git Homework 1
+Author: Maahin Mirza
+
+This file demonstrates Git branching, committing,
+and merging changes through a pull request.
